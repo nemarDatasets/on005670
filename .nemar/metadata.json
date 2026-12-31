@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG Resting State Recording",
-  "description": "This dataset contains resting-state stereo-electroencephalography (SEEG) recordings from two patients with epilepsy, acquired with implanted depth electrodes. It is provided in BIDS format as raw intracranial EEG data.",
-  "methods_description": "Recordings were acquired with Sinovation SDE-08 medical-grade stainless steel depth electrodes (0.8 mm diameter, 2 mm contact length, 1.5 mm insulator length, 3.5 mm center-to-center contact spacing, 8 to 16 contacts per electrode).",
+  "description": "This dataset contains resting-state stereo-electroencephalography (SEEG) recordings from two patients with epilepsy. Recordings were acquired with Sinovation SDE-08 stainless steel depth electrodes, each carrying 8 to 16 contacts. The dataset is organized in BIDS iEEG format with electrode positions and channel information.",
+  "methods_description": "Intracranial recordings were made with Sinovation SDE-08 medical-grade stainless steel depth electrodes (0.8 mm diameter, 2 mm contact length, 1.5 mm insulator length, 3.5 mm center-to-center contact spacing, 8-16 contacts per electrode) during resting state.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -57,8 +57,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "3840cf1854f0bca716f7cf04c4e54c0039accbc51393cd15042a216aa166ad06"
+  "source_hash": "7694ff3e82897358d500a4d711e86eb1e51ad53d2c97021a24b6d97fd1efeee9"
 }
